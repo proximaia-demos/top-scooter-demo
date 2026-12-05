@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Top Scooter — Scooters Elétricas em Campo Grande, RJ</title>
+<meta name="description" content="Top Scooter: scooters elétricas em Campo Grande, Rio de Janeiro. Economia, autonomia e liberdade no seu dia a dia. Fale com a loja no WhatsApp.">
+<meta property="og:title" content="Top Scooter — Scooters Elétricas">
+<meta property="og:description" content="Liberdade para ir mais longe. Scooters elétricas em Campo Grande, RJ.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;1,400&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0d; --bg2:#121216; --red:#e1261c; --red2:#ff3b30; --white:#f5f5f2; --grey:#9a9aa2;
+  --wa:#25d366;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'Archivo',sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.black{font-family:'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:.5px}
+
+/* diagonal helpers */
+.slash{position:absolute;background:var(--red);transform:skewY(-8deg);pointer-events:none}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(11,11,13,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.07)}
+.hd{display:flex;align-items:center;gap:14px;max-width:1200px;margin:0 auto;padding:12px 24px}
+.hd img{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 2px var(--red)}
+.hd .wm{font-family:'Archivo Black';font-size:20px;text-transform:uppercase}
+.hd .wm b{color:var(--red)}
+.hd nav{margin-left:auto;display:flex;gap:22px;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.hd nav a{opacity:.85;transition:.2s}
+.hd nav a:hover{color:var(--red);opacity:1}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#06230f;font-weight:700;padding:10px 18px;border-radius:999px;font-size:14px;transition:.2s;border:0;cursor:pointer}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(37,211,102,.35)}
+.hd .btn-wa{margin-left:14px}
+@media(max-width:760px){.hd nav{display:none}}
+
+/* hero */
+.hero{height:260vh;position:relative}
+.hero-stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hero-badge{position:absolute;top:-14vh;right:-10vw;width:56vw;max-width:760px;opacity:.07;z-index:0;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-inner{position:relative;z-index:2}
+.kicker{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:7px 14px;transform:skewX(-8deg)}
+.hero h1{font-size:clamp(42px,7.2vw,96px);line-height:.98;margin:18px 0 8px}
+.hero h1 .r{color:var(--red)}
+.hero p.sub{font-size:clamp(16px,2vw,21px);color:var(--grey);max-width:520px}
+.hero-ctas{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.btn-red{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:700;padding:13px 26px;border-radius:999px;font-size:15px;transition:.2s;text-transform:uppercase;letter-spacing:1px}
+.btn-red:hover{background:var(--red2);transform:translateY(-2px)}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.25);color:var(--white);font-weight:600;padding:13px 26px;border-radius:999px;font-size:15px;transition:.2s;text-transform:uppercase;letter-spacing:1px}
+.btn-ghost:hover{border-color:var(--red);color:var(--red)}
+.rider{position:absolute;bottom:-4vh;right:0;width:min(56vw,760px);z-index:1;will-change:transform;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.rider img{width:100%}
+.hero .sl1{width:46vw;height:16vh;right:-12vw;top:12vh;opacity:.14}
+.hero .sl2{width:30vw;height:10vh;right:8vw;bottom:-6vh;opacity:.1}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;color:var(--grey);font-size:12px;letter-spacing:2px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-hint .line{width:1px;height:44px;background:linear-gradient(var(--red),transparent);animation:drop 1.6s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:760px){.rider{width:92vw;bottom:-2vh}.hero{height:220vh}}
+
+/* load-in animation */
+.rise{opacity:0;transform:translateY(34px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.32s}.d4{animation-delay:.46s}
+
+/* marquee */
+.marq{background:var(--red);color:#fff;overflow:hidden;padding:14px 0;transform:skewY(-2deg);margin:8vh 0 0;position:relative;z-index:4}
+.marq-in{display:flex;gap:44px;white-space:nowrap;font-family:'Archivo Black';font-size:18px;text-transform:uppercase;letter-spacing:1.5px;animation:marq 22s linear infinite;width:max-content}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marq-in span::after{content:"⚡";margin-left:44px;opacity:.85}
+
+/* sections */
+section{position:relative;padding:12vh 0}
+.sec-head{display:flex;align-items:flex-end;gap:18px;margin-bottom:7vh;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(30px,4.6vw,56px);line-height:1}
+.sec-head h2 .r{color:var(--red)}
+.sec-head .num{font-family:'Archivo Black';color:transparent;-webkit-text-stroke:1.5px var(--red);font-size:clamp(30px,4.6vw,56px);opacity:.85}
+.sec-head p{width:100%;color:var(--grey);max-width:620px;font-size:16px}
+
+/* catalog */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:26px}
+.card{background:var(--bg2);border:1px solid rgba(255,255,255,.06);border-radius:18px;overflow:hidden;position:relative;transition:transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s, opacity .6s;opacity:0;transform:translateY(40px)}
+.card.on{opacity:1;transform:none}
+.card:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 24px 48px rgba(0,0,0,.5);border-color:rgba(225,38,28,.5)}
+.card .ph{position:relative;background:#0e0e11;aspect-ratio:4/5;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .tag{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 12px;transform:skewX(-8deg)}
+.card .body{padding:20px 20px 22px}
+.card h3{font-size:22px;margin-bottom:4px}
+.card h3 small{color:var(--red);font-size:14px;margin-left:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.chip{font-size:12px;color:var(--grey);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 11px}
+.chip b{color:var(--white);font-weight:600}
+.card .btn-wa{width:100%;justify-content:center}
+.card.featured{grid-column:span 2}
+@media(max-width:640px){.card.featured{grid-column:span 1}}
+
+/* customers */
+.cust{background:var(--bg2);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.cust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:760px){.cust-grid{grid-template-columns:1fr 1fr}}
+.cust a{position:relative;border-radius:16px;overflow:hidden;display:block;opacity:0;transform:translateY(40px);transition:.6s}
+.cust a.on{opacity:1;transform:none}
+.cust img{width:100%;aspect-ratio:9/14;object-fit:cover;transition:transform .5s}
+.cust a:hover img{transform:scale(1.06)}
+.cust .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(transparent 55%,rgba(0,0,0,.75))}
+.cust .play .circ{width:60px;height:60px;border-radius:50%;background:rgba(225,38,28,.92);display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff}
+.cust .cap{position:absolute;bottom:14px;left:16px;right:16px;font-size:14px;font-weight:600}
+
+/* store */
+.store-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+@media(max-width:860px){.store-grid{grid-template-columns:1fr}}
+.store-ph{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.store-ph img{border-radius:14px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.store-ph img:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
+.addr{display:flex;gap:12px;align-items:flex-start;margin:22px 0}
+.addr .pin{color:var(--red);font-size:22px;line-height:1.2}
+.addr p{font-size:17px;line-height:1.5}
+.addr small{color:var(--grey)}
+
+/* footer */
+footer{border-top:1px solid rgba(255,255,255,.08);padding:44px 0 60px;text-align:center;color:var(--grey);font-size:14px}
+footer .flogo{width:84px;height:84px;border-radius:50%;margin:0 auto 16px;box-shadow:0 0 0 2px var(--red)}
+footer .demo{margin-top:18px;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#6d6d75}
+footer .demo b{color:var(--grey)}
+
+/* fab */
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.45);transition:.2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:30px;height:30px;fill:#06230f}
+
+/* LGPD */
+.lgpd{position:fixed;left:16px;bottom:16px;z-index:70;max-width:380px;background:#17171c;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:18px 20px;font-size:13px;color:var(--grey);box-shadow:0 16px 40px rgba(0,0,0,.5);display:none}
+.lgpd.show{display:block}
+.lgpd b{color:var(--white)}
+.lgpd button{margin-top:12px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:9px 18px;font-weight:700;cursor:pointer;font-size:13px}
+.lgpd button:hover{background:var(--red2)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <img src="img/logo.png" alt="Logo Top Scooter">
+    <div class="wm">Top <b>Scooter</b></div>
+    <nav>
+      <a href="#modelos">Modelos</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#loja">A loja</a>
+    </nav>
+    <a class="btn-wa" href="https://wa.me/5521999673832?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20as%20scooters%20el%C3%A9tricas." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="hero">
+  <div class="hero-stick">
+    <img class="hero-badge" src="img/logo.png" alt="" aria-hidden="true">
+    <span class="slash sl1"></span>
+    <span class="slash sl2"></span>
+    <div class="wrap hero-inner">
+      <span class="kicker rise d1">Campo Grande · Rio de Janeiro</span>
+      <h1 class="rise d2">Liberdade para<br>ir <span class="r">mais longe</span></h1>
+      <p class="sub rise d3">Scooters elétricas econômicas e completas para encarar o seu dia a dia: sem gasolina, sem dor de cabeça e sem precisar de CNH.</p>
+      <div class="hero-ctas rise d4">
+        <a class="btn-red" href="#modelos">Ver modelos</a>
+        <a class="btn-ghost" href="https://wa.me/5521999673832?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20as%20scooters%20el%C3%A9tricas." target="_blank" rel="noopener">Falar com a loja</a>
+      </div>
+    </div>
+    <div class="rider" id="rider"><img id="riderImg" src="img/trixx-a.webp" alt="Scooter elétrica Trixx da Top Scooter"></div>
+    <div class="scroll-hint">Role<span class="line"></span></div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marq"><div class="marq-in" id="marq">
+  <span>Não precisa de CNH</span><span>Bateria de lítio</span><span>Economia todo dia</span><span>Scooters elétricas</span><span>Pronta entrega</span>
+</div></div>
+
+<!-- CATALOG -->
+<section id="modelos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">01</span>
+      <h2>Os <span class="r">modelos</span></h2>
+      <p>Cada scooter tem seu jeito: com cesta, com baú, triciclo, mais autonomia ou mais estilo. Chame a loja no WhatsApp e descubra qual combina com a sua rotina.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- CUSTOMERS -->
+<section class="cust" id="clientes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2>Quem tem, <span class="r">recomenda</span></h2>
+      <p>Clientes reais rodando com suas scooters Top Scooter.</p>
+    </div>
+    <div class="cust-grid">
+      <a href="https://www.instagram.com/topscooterofc/reel/DWrLsO6EWSP/" target="_blank" rel="noopener">
+        <img src="img/cliente-1.webp" alt="Cliente feliz com sua scooter elétrica" loading="lazy">
+        <span class="play"><span class="circ">▶</span></span>
+        <span class="cap">"Eu sou muito feliz com a minha motoca"</span>
+      </a>
+      <a href="https://www.instagram.com/topscooterofc/reel/DWrLsO6EWSP/" target="_blank" rel="noopener">
+        <img src="img/cliente-6.webp" alt="Cliente passeando de scooter elétrica" loading="lazy">
+        <span class="play"><span class="circ">▶</span></span>
+        <span class="cap">Liberdade no dia a dia</span>
+      </a>
+      <a href="https://www.instagram.com/topscooterofc/reel/DWrLsO6EWSP/" target="_blank" rel="noopener">
+        <img src="img/cliente-8.webp" alt="Cliente com sua scooter Top Scooter" loading="lazy">
+        <span class="play"><span class="circ">▶</span></span>
+        <span class="cap">Zero dor de cabeça</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- STORE -->
+<section id="loja">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2>A <span class="r">loja</span></h2>
+    </div>
+    <div class="store-grid">
+      <div class="store-ph">
+        <img src="img/facade-2.webp" alt="Fachada da loja Top Scooter" loading="lazy">
+        <img src="img/facade-5.webp" alt="Loja Top Scooter em Campo Grande" loading="lazy">
+        <img src="img/facade-8.webp" alt="Top Scooter — scooters elétricas" loading="lazy">
+      </div>
+      <div>
+        <h3 style="font-size:26px">Venha conhecer de perto</h3>
+        <div class="addr">
+          <span class="pin">📍</span>
+          <p>Estrada Rio São Paulo, 498 — Loja B<br><small>Campo Grande · Rio de Janeiro — RJ</small></p>
+        </div>
+        <p style="color:var(--grey);margin-bottom:26px">Na loja você recebe orientação para escolher o modelo certo pra sua rotina, sem risco e sem complicação.</p>
+        <a class="btn-wa" style="font-size:16px;padding:14px 28px" href="https://wa.me/5521999673832?text=Ol%C3%A1!%20Quero%20visitar%20a%20loja%20e%20conhecer%20as%20scooters." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="flogo" src="img/logo.png" alt="Top Scooter">
+  <div>Top Scooter · Scooters elétricas · Campo Grande, Rio de Janeiro</div>
+  <div style="margin-top:8px"><a href="https://www.instagram.com/topscooterofc/" target="_blank" rel="noopener">@topscooterofc</a></div>
+  <div class="demo">Demo feita pela <b>Próxima IA</b></div>
+</footer>
+
+<a class="fab" href="https://wa.me/5521999673832?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20as%20scooters%20el%C3%A9tricas." target="_blank" rel="noopener" aria-label="WhatsApp da loja">
+  <svg viewBox="0 0 24 24"><path d="M12 .8A11.1 11.1 0 0 0 .9 11.9c0 2 .5 3.9 1.5 5.6L.8 23.2l5.8-1.5a11.1 11.1 0 0 0 5.4 1.4A11.1 11.1 0 0 0 23.1 12 11.1 11.1 0 0 0 12 .8zm0 20.3c-1.7 0-3.4-.5-4.8-1.3l-.4-.2-3.5.9.9-3.4-.2-.4a9.2 9.2 0 1 1 8 4.4zm5.1-6.9c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.7-.3z"/></svg>
+</a>
+
+<div class="lgpd" id="lgpd">
+  <b>Cookies e privacidade.</b> Este site demonstrativo usa apenas armazenamento local para lembrar sua escolha. Nenhum dado pessoal é coletado ou compartilhado, conforme a LGPD (Lei 13.709/2018).
+  <br><button id="lgpdOk">Entendi</button>
+</div>
+
+<script>
+const WA = "5521999673832";
+const models = [
+ {name:"Trixx", pw:"1000W", img:"trixx-a", tag:"Queridinha da loja", feat:true,
+  specs:[["Velocidade","32 km/h"],["Autonomia","40 a 50 km"],["Bateria","Lítio 60V/20Ah"],["CNH","Não precisa"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter Trixx 1000W."},
+ {name:"X13", pw:"1000W", img:"x13", tag:"Fat tire",
+  specs:[["Velocidade","32 km/h"],["Autonomia","60 km"],["Extras","Bluetooth + ré"],["CNH","Não precisa"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter X13 1000W."},
+ {name:"X14", pw:"1000W", img:"x14", tag:"Novo visual",
+  specs:[["Velocidade","32 km/h"],["Autonomia","45 km"],["Extras","Bluetooth + ré"],["CNH","Não precisa"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter X14 1000W."},
+ {name:"ZS800", pw:"", img:"zs800", tag:"Com cesta",
+  specs:[["Velocidade","32 km/h"],["Autonomia","50 km"],["Bateria","Lítio 48V/25Ah"],["CNH","Não precisa"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter ZS800."},
+ {name:"DOT", pw:"1000W", img:"dot", tag:"Estilo urbano",
+  specs:[["Velocidade","32 km/h"],["Autonomia","55 km"],["Bateria","Lítio 60V/20Ah"],["CNH","Não precisa"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter DOT 1000W."},
+ {name:"IM10", pw:"800W", img:"im10", tag:"Com cesta",
+  specs:[["Velocidade","32 km/h"],["Autonomia","até 50 km"],["Bateria","48V/20Ah"],["Extras","Ré + Bluetooth"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter IM10 800W."},
+ {name:"IM10", pw:"1000W", img:"im10k", tag:"Mais potência",
+  specs:[["Velocidade","52 km/h"],["Autonomia","70 km"],["Bateria","24Ah"],["Extras","Ré + Bluetooth"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter IM10 1000W."},
+ {name:"Tazzo", pw:"1000W", img:"tazzo", tag:"Com baú",
+  specs:[["Velocidade","52 km/h"],["Autonomia","70 km"],["Bateria","Lítio 60V/24Ah"],["CNH","Não precisa"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter Tazzo 1000W."},
+ {name:"TTX Premium", pw:"1000W", img:"ttx", tag:"Premium",
+  specs:[["Velocidade","3 estágios"],["Autonomia","40 a 50 km"],["Bateria","Lítio 60V/20Ah"],["Extras","Ré + Bluetooth"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre a scooter TTX Premium 1000W."},
+ {name:"Triciclo", pw:"", img:"triciclo", tag:"3 rodas",
+  specs:[["Estabilidade","3 rodas"],["Bateria","Lítio 48V/20Ah"],["Extras","Banco traseiro + cesta"],["CNH","Não precisa"]],
+  msg:"Olá! Vim pelo site e quero saber mais sobre o Triciclo elétrico."},
+];
+const grid = document.getElementById('grid');
+grid.innerHTML = models.map(m => `
+ <article class="card ${m.feat?'featured':''}">
+   <div class="ph"><span class="tag">${m.tag}</span><img src="img/${m.img}.webp" alt="Scooter elétrica ${m.name} ${m.pw}" loading="lazy"></div>
+   <div class="body">
+     <h3>${m.name}<small>${m.pw}</small></h3>
+     <div class="chips">${m.specs.map(s=>`<span class="chip">${s[0]} <b>${s[1]}</b></span>`).join('')}</div>
+     <a class="btn-wa" href="https://wa.me/${WA}?text=${encodeURIComponent(m.msg)}" target="_blank" rel="noopener">Quero essa</a>
+   </div>
+ </article>`).join('');
+
+/* marquee duplication */
+const marq = document.getElementById('marq');
+marq.innerHTML += marq.innerHTML;
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target);} }), {threshold:.12});
+document.querySelectorAll('.card, .cust a').forEach(el => io.observe(el));
+
+/* hero ride-across */
+const hero = document.getElementById('hero');
+const rider = document.getElementById('rider');
+const riderImg = document.getElementById('riderImg');
+const views = ['img/trixx-a.webp','img/trixx-b.webp','img/trixx-c.webp'];
+views.forEach(v => { const i = new Image(); i.src = v; });
+let cur = -1;
+function onScroll(){
+  const r = hero.getBoundingClientRect();
+  const total = Math.max(1, r.height - innerHeight);
+  const p0 = -r.top / total;
+  const p = isFinite(p0) ? Math.min(1, Math.max(0, p0)) : 0;
+  const startX = 20, endX = -78; /* vw */
+  const x = startX + (endX - startX) * p;
+  const bob = Math.sin(p * Math.PI * 6) * 6;
+  const tilt = Math.sin(p * Math.PI * 6) * 1.2;
+  rider.style.transform = `translateX(${x}vw) translateY(${bob}px) rotate(${tilt}deg)`;
+  const idx = Math.max(0, Math.min(2, Math.floor(p * 3) || 0));
+  if(idx !== cur){ cur = idx; riderImg.src = views[idx]; }
+}
+addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+/* LGPD */
+const lg = document.getElementById('lgpd');
+try{ if(!localStorage.getItem('ts_lgpd')) lg.classList.add('show'); }catch(e){ lg.classList.add('show'); }
+document.getElementById('lgpdOk').onclick = () => { try{localStorage.setItem('ts_lgpd','1');}catch(e){} lg.classList.remove('show'); };
+</script>
+</body>
+</html>
