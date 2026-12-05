@@ -101,6 +101,7 @@ section{position:relative;padding:12vh 0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
 .chip{font-size:12px;color:var(--grey);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:5px 11px}
 .chip b{color:var(--white);font-weight:600}
+.card .ia{display:block;font-size:12px;color:var(--grey);margin-top:10px}
 .card .btn-wa{width:100%;justify-content:center}
 .card.featured{grid-column:span 2}
 @media(max-width:640px){.card.featured{grid-column:span 1}}
@@ -310,6 +311,7 @@ grid.innerHTML = models.map(m => `
    <div class="body">
      <h3>${m.name}<small>${m.pw}</small></h3>
      <div class="chips">${m.specs.map(s=>`<span class="chip">${s[0]} <b>${s[1]}</b></span>`).join('')}</div>
+     <small class="ia">Imagem ilustrativa fiel à unidade real da loja, gerada por IA em estúdio.</small>
      <a class="btn-wa" href="https://wa.me/${WA}?text=${encodeURIComponent(m.msg)}" target="_blank" rel="noopener">Quero essa</a>
    </div>
  </article>`).join('');
