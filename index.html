@@ -106,6 +106,12 @@ section{position:relative;padding:12vh 0}
 .card.featured{grid-column:span 2}
 @media(max-width:640px){.card.featured{grid-column:span 1}}
 
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:760px){.why-grid{grid-template-columns:1fr}}
+.why{background:#17171c;border:1px solid rgba(255,255,255,.08);border-radius:16px;overflow:hidden;padding-bottom:20px}
+.why img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 60%;background:#000}
+.why h3{font-size:19px;margin:16px 20px 6px}
+.why p{color:var(--grey);font-size:15px;margin:0 20px}
 /* customers */
 .cust{background:var(--bg2);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
 .cust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -156,7 +162,7 @@ footer .demo b{color:var(--grey)}
     <div class="wm">Top <b>Scooter</b></div>
     <nav>
       <a href="#modelos">Modelos</a>
-      <a href="#clientes">Clientes</a>
+      <a href="#clientes">Diferenciais</a>
       <a href="#loja">A loja</a>
     </nav>
     <a class="btn-wa" href="https://wa.me/5521999673832?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20as%20scooters%20el%C3%A9tricas." target="_blank" rel="noopener">WhatsApp</a>
@@ -205,25 +211,13 @@ footer .demo b{color:var(--grey)}
   <div class="wrap">
     <div class="sec-head">
       <span class="num">02</span>
-      <h2>Quem tem, <span class="r">recomenda</span></h2>
-      <p>Clientes reais rodando com suas scooters Top Scooter.</p>
+      <h2>Por que a <span class="r">Top Scooter</span></h2>
+      <p>Scooters elétricas para a rotina do Rio, com atendimento direto da loja.</p>
     </div>
-    <div class="cust-grid">
-      <a href="https://www.instagram.com/topscooterofc/reel/DWrLsO6EWSP/" target="_blank" rel="noopener">
-        <img src="img/cliente-1.webp" alt="Cliente feliz com sua scooter elétrica" loading="lazy">
-        <span class="play"><span class="circ">▶</span></span>
-        <span class="cap">"Eu sou muito feliz com a minha motoca"</span>
-      </a>
-      <a href="https://www.instagram.com/topscooterofc/reel/DWrLsO6EWSP/" target="_blank" rel="noopener">
-        <img src="img/cliente-6.webp" alt="Cliente passeando de scooter elétrica" loading="lazy">
-        <span class="play"><span class="circ">▶</span></span>
-        <span class="cap">Liberdade no dia a dia</span>
-      </a>
-      <a href="https://www.instagram.com/topscooterofc/reel/DWrLsO6EWSP/" target="_blank" rel="noopener">
-        <img src="img/cliente-8.webp" alt="Cliente com sua scooter Top Scooter" loading="lazy">
-        <span class="play"><span class="circ">▶</span></span>
-        <span class="cap">Zero dor de cabeça</span>
-      </a>
+    <div class="why-grid">
+      <div class="why"><img src="img/triciclo.webp" alt="Triciclo elétrico vermelho" loading="lazy"><h3>Um modelo para cada uso</h3><p>Com cesta, com baú, triciclo ou mais autonomia. Tem opção para o seu dia a dia.</p></div>
+      <div class="why"><img src="img/im10.webp" alt="Scooter elétrica verde com cesta" loading="lazy"><h3>Orientação na loja</h3><p>Você recebe ajuda para escolher o modelo certo, sem risco e sem complicação.</p></div>
+      <div class="why"><img src="img/tazzo.webp" alt="Scooter elétrica branca" loading="lazy"><h3>Atendimento direto</h3><p>Chame no WhatsApp, tire suas dúvidas e combine sua visita.</p></div>
     </div>
   </div>
 </section>
@@ -237,9 +231,9 @@ footer .demo b{color:var(--grey)}
     </div>
     <div class="store-grid">
       <div class="store-ph">
-        <img src="img/facade-2.webp" alt="Fachada da loja Top Scooter" loading="lazy">
-        <img src="img/facade-5.webp" alt="Loja Top Scooter em Campo Grande" loading="lazy">
-        <img src="img/facade-8.webp" alt="Top Scooter — scooters elétricas" loading="lazy">
+        <img src="img/fachada.webp" alt="Fachada da loja Top Scooter" loading="lazy">
+        <img src="img/x14.webp" alt="Scooter elétrica Top Scooter" loading="lazy">
+        <img src="img/zs800.webp" alt="Scooter elétrica Top Scooter" loading="lazy">
       </div>
       <div>
         <h3 style="font-size:26px">Venha conhecer de perto</h3>
